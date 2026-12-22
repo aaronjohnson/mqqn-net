@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="320" height="132" viewBox="0 0 320 132" xmlns="http://www.w3.org/2000/svg">
+  <!-- mqqn: gebo, ingwaz, isa. Plus, zero, minus. Drawn by brand/make-trio.py. -->
+  <rect width="320" height="132" rx="16" fill="#0a0a0f"/>
+  <g fill="#33ff33" opacity="1" shape-rendering="crispEdges">
+    <rect x="45" y="31" width="10" height="10"/>
+    <rect x="105" y="31" width="10" height="10"/>
+    <rect x="55" y="41" width="10" height="10"/>
+    <rect x="95" y="41" width="10" height="10"/>
+    <rect x="65" y="51" width="10" height="10"/>
+    <rect x="85" y="51" width="10" height="10"/>
+    <rect x="75" y="61" width="10" height="10"/>
+    <rect x="65" y="71" width="10" height="10"/>
+    <rect x="85" y="71" width="10" height="10"/>
+    <rect x="55" y="81" width="10" height="10"/>
+    <rect x="95" y="81" width="10" height="10"/>
+    <rect x="45" y="91" width="10" height="10"/>
+    <rect x="105" y="91" width="10" height="10"/>
+  </g>
+  <g fill="#33ff33" opacity="0.5" shape-rendering="crispEdges">
+    <rect x="185" y="31" width="10" height="10"/>
+    <rect x="175" y="41" width="10" height="10"/>
+    <rect x="195" y="41" width="10" height="10"/>
+    <rect x="165" y="51" width="10" height="10"/>
+    <rect x="205" y="51" width="10" height="10"/>
+    <rect x="155" y="61" width="10" height="10"/>
+    <rect x="215" y="61" width="10" height="10"/>
+    <rect x="165" y="71" width="10" height="10"/>
+    <rect x="205" y="71" width="10" height="10"/>
+    <rect x="175" y="81" width="10" height="10"/>
+    <rect x="195" y="81" width="10" height="10"/>
+    <rect x="185" y="91" width="10" height="10"/>
+  </g>
+  <g fill="#ffa300" opacity="1" shape-rendering="crispEdges">
+    <rect x="265" y="31" width="10" height="10"/>
+    <rect x="265" y="41" width="10" height="10"/>
+    <rect x="265" y="51" width="10" height="10"/>
+    <rect x="265" y="61" width="10" height="10"/>
+    <rect x="265" y="71" width="10" height="10"/>
+    <rect x="265" y="81" width="10" height="10"/>
+    <rect x="265" y="91" width="10" height="10"/>
+  </g>
+</svg>

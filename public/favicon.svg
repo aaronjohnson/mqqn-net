@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-  <!-- Unix pipe in phosphor green -->
+  <!-- Tetragram 73 of the Tai Xuan Jing, "Completion": two lines broken twice, two whole.
+       In base three the lines read 2 2 0 0. The book counts from one, so that is the 73rd. -->
   <rect width="32" height="32" rx="6" fill="#0a0a0f"/>
-  <text x="16" y="23" font-family="monospace" font-size="24" font-weight="400" fill="#33ff33" text-anchor="middle">|</text>
+  <g fill="#ffa300">
+    <rect x="6" y="5" width="5" height="3"/><rect x="13.5" y="5" width="5" height="3"/><rect x="21" y="5" width="5" height="3"/>
+    <rect x="6" y="11.5" width="5" height="3"/><rect x="13.5" y="11.5" width="5" height="3"/><rect x="21" y="11.5" width="5" height="3"/>
+  </g>
+  <g fill="#33ff33">
+    <rect x="6" y="18" width="20" height="3"/>
+    <rect x="6" y="24.5" width="20" height="3"/>
+  </g>
 </svg>

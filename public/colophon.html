@@ -72,6 +72,25 @@
             margin: 2rem 0;
         }
 
+        .mark {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .mark img {
+            max-width: 100%;
+            height: auto;
+            image-rendering: pixelated;
+        }
+
+        h2 + .mark {
+            margin-top: 1.5rem;
+        }
+
+        section + section {
+            margin-top: 3.5rem;
+        }
+
         .footnote {
             margin-top: 3rem;
             padding-top: 1.5rem;
@@ -100,11 +119,58 @@
     <main class="container">
         <h1>Colophon</h1>
 
+        <section>
+        <h2>The Mark</h2>
+
+        <div class="mark"><img src="/favicon.svg" width="128" height="128" alt="Four lines: two broken twice in amber, two whole in green"></div>
+
+        <p>The favicon is four lines. Two are broken twice. Two are whole.</p>
+
+        <p>It is a tetragram from the Tai Xuan Jing, a Chinese book from about 2 BCE. The book is a cousin of the I Ching. The I Ching has two kinds of line. This book has three. Four lines of three kinds make 81 figures. This is the 73rd. Its name is 成, Completion.</p>
+
+        <p>Read as a number in base three, the lines say 2 2 0 0. That is 72. The book counts from one.</p>
+
+        <p>Radio operators sign off with 73. It means best regards. The Unix pipe dates from 1973.</p>
+        </section>
+
+        <section>
+        <h2>Three Marks</h2>
+
+        <div class="mark"><img src="/marks/trio.svg" width="320" height="132" alt="Three runes in a row: a green cross, a dim green diamond, an amber stave"></div>
+
+        <p>Three runes stand for three values.</p>
+
+        <p>Gebo, the gift, is a cross. It stands for plus. Ingwaz is a diamond. It stands for zero. Isa, ice, is a single stave. It stands for minus.</p>
+
+        <p>Plus, zero and minus are enough to count with. That way of writing numbers is called balanced ternary.</p>
+
+        <p>Isa is also the pipe. The first mark is still in there.</p>
+
+        <p>Green is plus and amber is minus. Amber was the other colour of old terminals.</p>
+        </section>
+
+        <section>
+        <h2>Two Seeds</h2>
+
+        <div class="mark"><img src="/marks/two-seeds.svg" width="576" height="238" alt="Two triangles of small runes, one green and one amber, growing toward each other"></div>
+
+        <p>This one is grown, not drawn.</p>
+
+        <p>Every cell holds plus, zero or minus. A plus is planted at the top. A minus is planted a little way off. Each row follows from the row above. A cell is the sum of its two neighbours, wrapped back into three values. Zeros are left blank.</p>
+
+        <p>Each seed grows a triangle made of smaller triangles. With two values this is Sierpinski's gasket. With three, the holes come in threes. The two triangles grow until they meet.</p>
+
+        <p>The program that grows it is <a href="https://github.com/aaronjohnson/mqqn-net/blob/dvara/brand/make-mark.py">make-mark.py</a>.</p>
+        </section>
+
+        <section>
         <h2>The Pipe</h2>
+
+        <p>The first mark, from January 2026 to December 2026. It is kept <a href="/marks/pipe.svg">here</a>.</p>
 
         <div class="pipe">|</div>
 
-        <p>The favicon is <code>|</code> — the Unix pipe, invented by Doug McIlroy at Bell Labs in 1973.</p>
+        <p>The first favicon was <code>|</code> — the Unix pipe, invented by Doug McIlroy at Bell Labs in 1973.</p>
 
         <p>In Unix, the pipe connects programs: the output of one becomes the input of another. <code>ls | grep txt</code> — list files, filter for text. Small tools, composed together.</p>
 
@@ -113,6 +179,7 @@
         <p>The pipe is the interface where data meets process. It's the literal connection point — which is what mqqn builds: software where physical devices meet data systems.</p>
 
         <p>The phosphor green (#33ff33) references the P1 phosphor of early monochrome CRTs — the color of terminal screens before color displays became standard.</p>
+        </section>
 
         <div class="footnote">
             <p><span class="footnote-marker">*</span> The name mqqn was inspired by the recursive acronyms of GNU ("GNU's Not Unix") and HURD ("HIRD of Unix-Replacing Daemons," where HIRD is "HURD of Interfaces Representing Depth"). In this tradition: mQQn — Quality, Quantity Not! Or transpose the QQs; it matters not.</p>
